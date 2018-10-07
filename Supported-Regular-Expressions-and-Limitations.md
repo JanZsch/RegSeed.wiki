@@ -1,0 +1,30 @@
+## Backus-Naur-Form
+
+RegSeed supports regular expressions that can be expressed by the following Backus-Naur-Form:
+
+```
+<RE> 		::= <union>
+<union> 	::= <union> "|" <concat> | <concat>
+<concat> 	::= <concat><repeat> | <repeat>
+<repeat>        ::= <compl> | <compl> {n,} | <compl> {n,m} | <compl> {n} | <compl> {,n} | <compl> + | <compl> * | <compl> ? 
+<compl> 	::= ~ <compl> | <elementary>
+<elementary> 	::= <charclass> | <negcharclass> | <group> | <any> | <char> 
+<group> 	::= "(" <RE> ")"
+<any>	 	::= "."
+<char> 		::= any non metacharacter | "\" metacharacter
+<charclass> 	::= "[" <charset> "]"
+<negcharclass> 	::= "[^" <charset> "]"
+<charset> 	::= <charset><charset> | <range> | <char>
+<range> 	::= <char> "-" <char>
+```
+### Limitations
+
+As can be seen from the above Backus-Naur-Form, *RegSeed* does not accept all regular expressions that are otherwise supported by the .net standard. Some of the missing expressions can be remedied others can't (at least at the moment). 
+
+1. There is no inherent support for wild cards. However, by calling the string extension *PreprocessWildCards* provided by RegSeed on the regex pattern, the standard wild cards, such as *\d*, *\w*, *\W* and so on, are replaced by equivalent but supported regular expressions. 
+
+| Wild Card | Equivalent Regular Expression |
+| :---------: | :----------------------------: |
+| \d | [0-9]
+  
+2. no support for look-ahead/behind operators -> explanation
