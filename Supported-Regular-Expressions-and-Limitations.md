@@ -21,10 +21,10 @@ RegSeed supports regular expressions that can be expressed by the following Back
 
 As can be seen from the above Backus-Naur-Form, *RegSeed* does not accept all regular expressions that are otherwise supported by the .net standard. Some of the missing expressions can be remedied others can't (at least at the moment). 
 
-1. There is no inherent support for wild cards. However, by calling the string extension *PreprocessWildCards* provided by RegSeed on the regex pattern, the standard wild cards, such as *\d*, *\w*, *\W* and so on, are replaced by equivalent but supported regular expressions. 
-
-| Wild Card | Equivalent Regular Expression |
-| :---------: | :----------------------------: |
-| \d | [0-9]
+1. There is no inherent support for wild cards. However, by calling the string extension *PreprocessWildCards* provided by RegSeed on the regex pattern, the standard wild cards, such as *\d*, *\w*, *\W* and so on, are replaced by equivalent but supported regular expressions.  
+ 
+	| Wild Card | Equivalent Regular Expression |
+	| :---------: | :----------------------------: |
+	| \d | [0-9] |
   
-2. no support for look-ahead/behind operators -> explanation
+2. There is, so far, no support for look-ahead/behind operators. The reason is that it would be possible to create expressions that are always false and, hence, no valid random string exists.
