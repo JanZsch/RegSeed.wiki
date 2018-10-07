@@ -22,17 +22,17 @@ RegSeed supports regular expressions that can be expressed by the following Back
 As can be seen from the above Backus-Naur-Form, *RegSeed* does not accept all regular expressions that are otherwise supported by the .net standard. Some of the missing expressions can be remedied others can't (at least at the moment). 
 
 1. There is no inherent support for wild cards. However, by calling the string extension *PreprocessWildCards* provided by RegSeed on the regex pattern, the standard wild cards, such as *\d*, *\w*, *\W* and so on, are replaced by equivalent but supported regular expressions.  
-```c#
-public void Main(string[] argv)
-{
-    const string pattern = @"\w{5,10}";
-    var regseed = new RegSeed(pattern.PreprocessWildCards());
+	```cs
+	public void Main(string[] argv)
+	{
+	    const string pattern = @"\w{5,10}";
+	    var regseed = new RegSeed(pattern.PreprocessWildCards());
+	
+	    Console.WriteLine(regseed.Generate());
+	}
+	```
 
-    Console.WriteLine(regseed.Generate());
-}
-```
-
-The following wild cards are replaced by the method  *PreprocessWildCards*:
+	The following wild cards are replaced by the method  *PreprocessWildCards*:  
  
 	| Wild Card | Equivalent Regular Expression |
 	| :---------: | :----------------------------: |
