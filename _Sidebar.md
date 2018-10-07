@@ -1,4 +1,4 @@
- [Getting Started]()  
- [Supported Regular Expressions]()  
+ [Getting Started](https://github.com/JanZsch/RegSeed/wiki/Getting-Started)  
+ [Supported Regular Expressions and Limitations](https://github.com/JanZsch/RegSeed/wiki/Supported-Regular-Expressions-and-Limitations)  
  [Custom Alphabets and RandomGenerators]()  
  [Error Codes an their meaning]()  
