@@ -37,9 +37,10 @@ As can be seen from the above Backus-Naur-Form, *RegSeed* does not accept all re
 	| Wild Card | Equivalent Regular Expression |
 	| :---------: | :----------------------------: |
 	| \d | [0-9] |
-	| \d | [0-9] |
-	| \d | [0-9] |
-	| \d | [0-9] |
-	| \d | [0-9] |
+	| \D | [^0-9] |
+	| \w | [a-zA-Z0-9_] |
+	| \W | [^a-zA-Z0-9_] |
+	| \s | [*space*\|*tabstop*\|*newline*] |
+	| \S | [^*space*\|*tabstop*\|*newline*] |
   
 2. There is, so far, no support for look-ahead/behind operators. The reason is that it would be possible to create expressions that are always false and, hence, no valid random string exists.
