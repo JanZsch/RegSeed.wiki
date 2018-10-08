@@ -3,5 +3,5 @@ Welcome to the RegSeed-Wiki. Here you can find some more in-depth information on
 1. [Getting Started](https://github.com/JanZsch/RegSeed/wiki/Getting-Started)
 1. [Supported Regular Expressions and Limitations](https://github.com/JanZsch/RegSeed/wiki/Supported-Regular-Expressions-and-Limitations)
 1. [Custom Alphabets and RandomGenerators]()
-1. [Error Codes an their meaning]()
+1. [Error Codes an their meaning](https://github.com/JanZsch/RegSeed/wiki/Error-Codes-an-their-meaning)
 
