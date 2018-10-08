@@ -1,7 +1,7 @@
 If you use the *TryLoadRegexPattern* method to load regex patterns, you obtain an *IParseResult* object. Besides the parse status (success/failure) and the position up to which the parsing succeeded, it contains an enumeration encoding the nature of the parsing error in case one occurred.  
 In the table below are listed all possible error values and their respective meaning:
 
-| RegexErrortype | Meaning |
+| RegexErrorType | Meaning |
 | -------------: | ------- |
 | IntegerIntervalSeparatorExpected | ',' expected" |
 | IntegerIntervalExpected |  Integer Interval expected, e.g. '{2,8}'. |
@@ -15,4 +15,4 @@ In the table below are listed all possible error values and their respective mea
 | CloseCharacterClassExpected | ']' expected. |
 | CharacterTypeExpressionExpected | Single character, character range or '.' expected. |
 | ClosePrecedenceExpected | ')' expected. |
-| UnionExpressionExpected | '|' expected. | 
+| UnionExpressionExpected | '\|' expected. | 
