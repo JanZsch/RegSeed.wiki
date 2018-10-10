@@ -17,6 +17,15 @@ RegSeed supports regular expressions that can be expressed by the following Back
 <charset> 	::= <charset><charset> | <range> | <char>
 <range> 	::= <char> "-" <char>
 ```
+
+Thereby, the sub-expressions used in the above BNF have the following meaning:
+
+| Sub-Expression | Meaning |
+| -------------- | ------- |
+| <union> | a collection of <concat>-expressions where one of the specified <concat>'s is chosen: |
+|         | red \| green \| yellow  --> red **or** green **or** yellow   |  
+
+
 ### Limitations
 
 As can be seen from the above Backus-Naur-Form, *RegSeed* does not accept all regular expressions that are otherwise supported by the .net standard. Some of the missing expressions can be remedied others can't (at least at the moment). 
