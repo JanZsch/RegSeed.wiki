@@ -34,7 +34,7 @@ Thereby, the sub-expressions used in the above BNF have the following meaning:
 | \<compl\> | for each character class, the to be inverted expression is comprised of, the complement character class is taken | *'~(red)'* --> [^r][^e][^d] |
 
 **Warning:**  
-The \<union\>-Expression, i.e. \|, does **not** behave like a *logical* OR operation under the complement operation. The reason is that '|' does not act characterwise but on *complete* expression.  
+The \<union\>-Expression, i.e. '\|', does **not** behave like a *logical* OR operation under the complement operation. The reason is that '|' does not act characterwise but on *complete* expression.  
 
 Consider, for instance, the following regular expression *'~(red | top)'*. For this regex RegSeed might create as a result the string 'top', as RegSeed first chooses one of the two choices and, afterwards, takes its complement. So, when in the first step the word 'red' was selected and then inverted, the word 'top' might actually be generated, as it lies in the complement of 'red', i.e. *[^r][^e][^d]*. By the same logic, the regex might also produce the word 'red' when the complement of 'top' is taken.  
 This might however not be the result which was originally intended by the above regex pattern, namely that the generated string can anything *but* 'red' or 'top'.    
