@@ -26,11 +26,11 @@ Thereby, the sub-expressions used in the above BNF have the following meaning:
 | \<concat\> |  a concatenation of \<repeat\>-expressions | *'r(e\|E)d'* --> red **or** rEd |
 | \<repeat\>| concatenates a \<compl\>-expression with its self accordingly to the specified integer range: |  |
 |           |  *\{n,m}\* --> concatenates the \<compl\>-expression at least *n* but at most *m* times | *'a{1,3}'* --> a **or** aa **or** aaa   |
-|           |  *\{,m}\* = *\{0,m}\* | *'a{,2}'* --> '' **or** a **or** aa   |   
+|           |  *\{,m}\* --> *\{0,m}\* | *'a{,2}'* --> '' **or** a **or** aa   |   
 |           |  *\{n,}\* --> concatenates the \<compl\>-expression at least *n* times | *'a{2,}'* --> aa **or** aaa **or** ...   |
-|           |  *\** = *\{0,\}* | *'a\*'* --> '' **or** a **or** aa **or** ...   |
-|           |  *+* = *\{1,\}* | *'a+'* --> a **or** aa **or** aaa **or** ...   |
-|           |  *?* = *\{0,1\}* | *'a?'* --> '' **or** a |
+|           |  *\** --> *\{0,\}* | *'a\*'* --> '' **or** a **or** aa **or** ...   |
+|           |  *+* --> *\{1,\}* | *'a+'* --> a **or** aa **or** aaa **or** ...   |
+|           |  *?* --> *\{0,1\}* | *'a?'* --> '' **or** a |
 
 ### Limitations
 
