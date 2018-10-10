@@ -20,10 +20,12 @@ RegSeed supports regular expressions that can be expressed by the following Back
 
 Thereby, the sub-expressions used in the above BNF have the following meaning:
 
-| Sub-Expression | Meaning |
-| -------------- | ------- |
-| <union> | a collection of <concat>-expressions where one of the specified <concat>'s is chosen: |
-|         | red \| green \| yellow  --> red **or** green **or** yellow   |  
+| Sub-Expression | Meaning | Example |
+| -------------- | ------- | ------- |
+| \<union\> | a collection of \<concat\>-expressions where one of the specified \<concat\>'s is chosen | *'red \| green \| yellow'*  --> red **or** green **or** yellow | 
+| \<concat\> |  a concatenation of \<repeat\>-expressions | *'r(e|E)d'* --> red **or** rEd |
+| \<repeat\>| concatenates a \<compl\>-expression with its self accordingly to the specified integer range: |  |
+|           |  *\{n,m}\* --> concatenates the \<compl\>-expression at least *n* but at most *m* times | *'a{1,3}'* --> a **or** aa **or** aaa   |   
 
 
 ### Limitations
