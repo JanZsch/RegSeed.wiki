@@ -31,12 +31,19 @@ Thereby, the sub-expressions used in the above BNF have the following meaning:
 |           |  \* --> *\{0,\}* | *'a\*'* --> '' **or** a **or** aa **or** ...   |
 |           |  + --> *\{1,\}* | *'a+'* --> a **or** aa **or** aaa **or** ...   |
 |           |  ? --> *\{0,1\}* | *'a?'* --> '' **or** a |
+| \<compl\> | for each character class, the to be inverted expression is comprised of, the complement character class is taken | *'~(red)'* --> [^r][^e][^d] |
+
+**Warning:**
+The \<union\>-Expression, i.e. \|, does **not** behave like a *logical* OR operation under the complement operation. The reason is that '|' does not act characterwise but on *complete* expression.  
+Consider, for instance, the following regular expression *'~(red | top)'*. For this regex RegSeed might create as a result the string 'top', as RegSeed first chooses one of the two choices and, afterwards, takes its complement. So, when in the first step the word 'red' was selected and then inverted, the word 'top' might actually be generated, as it lies in the complement of 'red', i.e. *[^r][^e][^d]*. By the same logic, the regex might also produce the word 'red' when the complement of 'top' is taken.  
+This might however not be the result which was originally intended by the above regex pattern, namely that the generated string can anything *but* 'red' or 'top'.    
 
 ### Limitations
 
 As can be seen from the above Backus-Naur-Form, *RegSeed* does not accept all regular expressions that are otherwise supported by the .net standard. Some of the missing expressions can be remedied others can't (at least at the moment). 
 
 1. There is no inherent support for wild cards. However, by calling the string extension *ReplaceRegexWildCards* provided by RegSeed on the regex pattern, the standard wild cards, such as *\d*, *\w*, *\W* and so on, are replaced by equivalent but supported regular expressions.  
+
 	```cs
 	public void Main(string[] argv)
 	{
@@ -59,4 +66,4 @@ As can be seen from the above Backus-Naur-Form, *RegSeed* does not accept all re
 	| \S        | [^*space*\|*tabstop*\|*newline*]|
   
 
-2. There is, so far, no support for look-ahead/behind operators. The reason is that it would be possible to create expressions that are always false and, hence, no valid random string exists.
+2. There is, so far, no support for look-around operators. The reason is that it would easily be possible to create expressions that are always false and, hence, no valid random string exists.
