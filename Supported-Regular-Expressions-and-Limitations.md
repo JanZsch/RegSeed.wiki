@@ -5,9 +5,10 @@ RegSeed supports regular expressions that can be expressed by the following Back
 ```
 <RE> 		::= <union>
 <union> 	::= <union> "|" <concat> | <concat>
+<intersect> 	::= <intersect> "&" <compl> | <compl>
+<compl> 	::= ~ <compl> | <concat>
 <concat> 	::= <concat><repeat> | <repeat>
-<repeat>        ::= <compl> | <compl> {n,} | <compl> {n,m} | <compl> {n} | <compl> {,n} | <compl> + | <compl> * | <compl> ? 
-<compl> 	::= ~ <compl> | <elementary>
+<repeat>        ::= <elementary> | <elementary> {n,} | <elementary> {n,m} | <elementary> {n} | <elementary> {,n} | <elementary> + | <elementary> * | <elementary> ? 
 <elementary> 	::= <charclass> | <negcharclass> | <group> | <any> | <char> 
 <group> 	::= "(" <RE> ")"
 <any>	 	::= "."
@@ -23,6 +24,8 @@ Thereby, the sub-expressions used in the above BNF have the following meaning:
 | Sub-Expression | Meaning | Example |
 | -------------- | ------- | ------- |
 | \<union\> | a collection of \<concat\>-expressions where one of the specified \<concat\>'s is chosen | *'red \| green \| yellow'*  --> red **or** green **or** yellow | 
+| \<intersection\> |   | *'[Rr]ed \& red'*  --> red | 
+| \<compl\> |  | *'[Rr]ed & ~(red)'*  --> Red | 
 | \<concat\> |  a concatenation of \<repeat\>-expressions | *'r(e\|E)d'* --> red **or** rEd |
 | \<repeat\>| concatenates a \<compl\>-expression with its self accordingly to the specified integer range: |  |
 |           |  *{n,m}* --> concatenates the \<compl\>-expression at least *n* but at most *m* times | *'a{1,3}'* --> a **or** aa **or** aaa   |
@@ -31,13 +34,6 @@ Thereby, the sub-expressions used in the above BNF have the following meaning:
 |           |  \* --> *\{0,\}* | *'a\*'* --> '' **or** a **or** aa **or** ...   |
 |           |  + --> *\{1,\}* | *'a+'* --> a **or** aa **or** aaa **or** ...   |
 |           |  ? --> *\{0,1\}* | *'a?'* --> '' **or** a |
-| \<compl\> | for each character class, the to be inverted expression is comprised of, the complement character class is taken | *'~(red)'* --> [^r][^e][^d] |
-
-**Warning:**  
-The \<union\>-Expression, i.e. '\|', does **not** behave like a *logical* OR operation under the complement operation. The reason is that '|' does not act characterwise but on *complete* expression.  
-
-Consider, for instance, the following regular expression *'~(red | top)'*. For this regex RegSeed might create as a result the string 'top', as RegSeed first picks one of the two choices and, afterwards, takes its complement. So, when in the first step the word 'red' was selected and then inverted, the word 'top' might actually be generated, as it lies in the complement of 'red', i.e. *[^r][^e][^d]*. By the same logic, the regex might also produce the word 'red' when the complement of 'top' is taken.  
-This might however not be the result which was originally intended by the above regex pattern, namely that the generated string can anything *but* 'red' or 'top'.    
 
 ### Limitations
 
