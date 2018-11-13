@@ -4,9 +4,9 @@ RegSeed supports regular expressions that can be expressed by the following Back
 
 ```
 <RE> 		::= <union>
-<union> 	::= <union> "|" <concat> | <concat>
-<intersect> 	::= <intersect> "&" <compl> | <compl>
-<compl> 	::= ~ <compl> | <concat>
+<union> 	::= <union> "|" <intersection> | <intersection>
+<intersection> 	::= <intersect> "&" <complement> | <complement>
+<complement> 	::= ~ <complement> | <concat>
 <concat> 	::= <concat><repeat> | <repeat>
 <repeat>        ::= <elementary> | <elementary> {n,} | <elementary> {n,m} | <elementary> {n} | <elementary> {,n} | <elementary> + | <elementary> * | <elementary> ? 
 <elementary> 	::= <charclass> | <negcharclass> | <group> | <any> | <char> 
@@ -23,9 +23,9 @@ Thereby, the sub-expressions used in the above BNF have the following meaning:
 
 | Sub-Expression | Meaning | Example |
 | -------------- | ------- | ------- |
-| \<union\> | a collection of \<concat\>-expressions where one of the specified \<concat\>'s is chosen | *'red \| green \| yellow'*  --> red **or** green **or** yellow | 
-| \<intersection\> |   | *'[Rr]ed \& red'*  --> red | 
-| \<compl\> |  | *'[Rr]ed & ~(red)'*  --> Red | 
+| \<union\> | a collection of \<intersection\>-expressions where one of the specified \<concat\>'s is chosen | *'red \| green \| yellow'*  --> red **or** green **or** yellow | 
+| \<intersection\> | A collection of \<complement\>-Expression where each subexpression must be fulfilled and one of the resulting possibilities is chosen. | *'[RrBb]ed \& [Rr]ed'*  --> red **or** Red | 
+| \<complement\> | Generates any string that is *not* described by the complement expression | *'[RrBb]ed & ~([Bb]ed)'*  --> Red **or** red | 
 | \<concat\> |  a concatenation of \<repeat\>-expressions | *'r(e\|E)d'* --> red **or** rEd |
 | \<repeat\>| concatenates a \<compl\>-expression with its self accordingly to the specified integer range: |  |
 |           |  *{n,m}* --> concatenates the \<compl\>-expression at least *n* but at most *m* times | *'a{1,3}'* --> a **or** aa **or** aaa   |
