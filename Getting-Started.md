@@ -35,4 +35,4 @@ public void Main(string[] argv)
 }
 ```  
 
-For a more detailed description of *RegSeed*'s capabilities sie [API](). 
+For a more detailed description of *RegSeed*'s capabilities see [API](). 
