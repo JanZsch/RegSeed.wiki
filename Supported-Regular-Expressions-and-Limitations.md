@@ -39,20 +39,20 @@ Thereby, the sub-expressions used in the above BNF have the following meaning:
 
 As can be seen from the above Backus-Naur-Form, *RegSeed* does not accept all regular expressions that are otherwise supported by the .net standard. Some of the missing expressions can be remedied others can't (at least at the moment). 
 
-1. There is no inherent support for wild cards. However, by calling the method *UseStandardWildCards* on a *RegSeed* object prior loading the regex pattern, the standard wild cards, such as *\d*, *\w*, *\W* and so on, are replaced by equivalent but supported regular expressions.  
+1. There is no inherent support for wild cards. However, by calling the method *EnableStandardWildCards* on a *RegSeed* object prior loading the regex pattern, the standard wild cards, such as *\d*, *\w*, *\W* and so on, are replaced by equivalent but supported regular expressions.  
 
 	```cs
 	public void Main(string[] argv)
 	{
 	    const string pattern = @"\w{5,10}";
-	    var regseed = new RegSeed().UseStandardWildCards();
+	    var regseed = new RegSeed().EnableStandardWildCards();
             regseed.TryLoadPattern(pattern);
 	
 	    Console.WriteLine(regseed.Generate());
 	}
 	```
 
-	The following wild cards are replaced when the method *UseStandardWildCards* was called:  
+	The following wild cards are replaced when the method *EnableStandardWildCards* was called:  
  
 	| Wild Card | Equivalent Regular Expression   |
 	| :-------: | ------------------------------- |
