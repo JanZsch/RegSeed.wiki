@@ -1,4 +1,3 @@
-# RegSeed API
 
 Provides Methods for loading and generating strings matching regex patterns.  
 
