@@ -34,15 +34,5 @@ public void Main(string[] argv)
     Console.WriteLine(regseed.Generate());
 }
 ```  
-  
 
-### Additional Constructors
-
-In addition to the constructors mentioned above, there are a few more constructors you could use whenever you might need to extend the standard use case:
-
-| Constructors   |      Description |
-|:------------------------------------------:|-------------|
-| `RegSeed(Random, IParserAlphabet)` |  This constructor allows you to pass a custom Random instance or a custom [parser alphabet]() defining all characters allowed in a regex pattern. This constructor requires loading the regex pattern via the *TryLoadRegexPattern* method.|
-| `RegSeed(string, Random, IParserAlphabet)` |    Works similar to the latter constructor only that the regex pattern will be loaded instantly.   |
-|`RegSeed(IRandomGenerator, IParserAlphabet)`| Instead of relying on the standard Microsoft random generator, you can provide your own implementation for generating random integers. |  
-
+For a more detailed description of *RegSeed*'s capabilities sie [API](). 
