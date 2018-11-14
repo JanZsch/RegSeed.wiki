@@ -22,4 +22,4 @@ The parameter tells you how long the complement of such an atomic expression can
   ---
   
   [Previous](https://github.com/JanZsch/RegSeed/wiki/RegSeed-Constructor)  
-  [Next](https://github.com/JanZsch/RegSeed/wiki/RegSeed/RegSeed.SetMaxCharClassInverseLength-Method)
+  [Next](https://github.com/JanZsch/RegSeed/wiki/RegSeed.SetMaxCharClassInverseLength-Method)
