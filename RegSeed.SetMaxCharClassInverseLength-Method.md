@@ -44,4 +44,4 @@ Thrown when `maxCharClassinverseLength < 1`.
   ---
   
   [Previous](https://github.com/JanZsch/RegSeed/wiki/RegSeed.MaxCharClassInverseLength-Property)  
-  [Next](https://github.com/JanZsch/RegSeed/wiki/RegSeed/RegSeed.EnableStandardWildCards-Method)
+  [Next](https://github.com/JanZsch/RegSeed/wiki/RegSeed.EnableStandardWildCards-Method)
