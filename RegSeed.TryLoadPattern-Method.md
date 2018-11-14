@@ -19,4 +19,4 @@ The loading succeeded when `tryLoadPatternResult.IsSuccess == true`.
   ---
   
   [Previous](https://github.com/JanZsch/RegSeed/wiki/RegSeed.EnableStandardWildards-Method)  
-  [Next](https://github.com/JanZsch/RegSeed/wiki/RegSeed/RegSeed.Generate-Method)
+  [Next](https://github.com/JanZsch/RegSeed/wiki/RegSeed.Generate-Method)
