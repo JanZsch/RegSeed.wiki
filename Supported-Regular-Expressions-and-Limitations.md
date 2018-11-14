@@ -65,3 +65,9 @@ As can be seen from the above Backus-Naur-Form, *RegSeed* does not accept all re
   
 
 2. There is, so far, no support for look-around operators. The reason is that it would easily be possible to create expressions that are always false and, hence, no valid random string exists.
+
+---
+
+[Previous](https://github.com/JanZsch/RegSeed/wiki/Getting-Started)
+[Next](https://github.com/JanZsch/RegSeed/wiki/Custom-Alphabets-and-RandomGenerators)
+

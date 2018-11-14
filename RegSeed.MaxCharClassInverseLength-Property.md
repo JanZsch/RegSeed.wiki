@@ -18,3 +18,8 @@ The parameter tells you how long the complement of such an atomic expression can
 | ~\[b-z\] | 1 | a, A, B, C, ..., 1, 2, 3, ... |
 | ~\[b-z\] | 2 | a, A, B, C, ..., aa, ab, ac, ... |
 
+
+  ---
+  
+  [Previous](https://github.com/JanZsch/RegSeed/wiki/RegSeed-Constructor)  
+  [Next](https://github.com/JanZsch/RegSeed/wiki/RegSeed/RegSeed.SetMaxCharClassInverseLength-Method)

@@ -16,3 +16,9 @@ In the table below are listed all possible error values and their respective mea
 | CharacterTypeExpressionExpected | Single character, character range or '.' expected. |
 | ClosePrecedenceExpected | ')' expected. |
 | UnionExpressionExpected | '\|' expected. | 
+
+
+---
+
+[Previous](https://github.com/JanZsch/RegSeed/wiki/Custom-Alphabets-and-RandomGenerators)
+[Next](https://github.com/JanZsch/RegSeed/wiki/API)

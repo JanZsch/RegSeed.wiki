@@ -6,3 +6,7 @@ Welcome to the RegSeed-Wiki. Here you can find some more in-depth information on
 1. [Error Codes an their meaning](https://github.com/JanZsch/RegSeed/wiki/Error-Codes-an-their-meaning)
 1. [API](https://github.com/JanZsch/RegSeed/wiki/API)
 
+
+---
+
+[Next](https://github.com/JanZsch/RegSeed/wiki/Getting-Started)

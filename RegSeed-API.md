@@ -23,7 +23,13 @@ public class RegSeed
 
 |    |    |
 |:-- |:-- |
-| [`SetMaxCharClassInverseLength(int)`]() | Set the maximally possible length of a character's or character class' complement | 
-| [`EnableStandardWildCards()`]() | Allow standard wild cards such as '\w', '\d', ... | 
-| [`TryLoadRegexPattern(string)`]() | Load the regex pattern that is used for string generation | 
-| [`Generate()`]() | Generates a random string based on a regex pattern | 
+| [`SetMaxCharClassInverseLength(int)`](https://github.com/JanZsch/RegSeed/wiki/RegSeed.SetMaxCharClassInverseLength-Method) | Set the maximally possible length of a character's or character class' complement | 
+| [`EnableStandardWildCards()`](https://github.com/JanZsch/RegSeed/wiki/RegSeed.EnableStandardWildCards-Method) | Allow standard wild cards such as '\w', '\d', ... | 
+| [`TryLoadRegexPattern(string)`](https://github.com/JanZsch/RegSeed/wiki/RegSeed.TryLoadPattern-Method) | Load the regex pattern that is used for string generation | 
+| [`Generate()`](https://github.com/JanZsch/RegSeed/wiki/RegSeed.Generate-Method) | Generates a random string based on a regex pattern | 
+
+
+---
+
+[Previous](https://github.com/JanZsch/RegSeed/wiki/API)  
+[Next](https://github.com/JanZsch/RegSeed/wiki/RegSeed-Constructor)
