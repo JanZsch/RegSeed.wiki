@@ -22,4 +22,4 @@ Thrown when no regex pattern was loaded.
  
   ---
   
-  [Previous](https://github.com/JanZsch/RegSeed/wiki/RegSeed.TryLoadPattern-Method) 
+  [Previous](https://github.com/JanZsch/RegSeed/wiki/RegSeed.TryLoadPattern-Method)   

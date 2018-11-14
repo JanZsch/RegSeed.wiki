@@ -68,6 +68,6 @@ As can be seen from the above Backus-Naur-Form, *RegSeed* does not accept all re
 
 ---
 
-[Previous](https://github.com/JanZsch/RegSeed/wiki/Getting-Started)
+[Previous](https://github.com/JanZsch/RegSeed/wiki/Getting-Started)  
 [Next](https://github.com/JanZsch/RegSeed/wiki/Custom-Alphabets-and-RandomGenerators)
 

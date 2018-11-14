@@ -11,5 +11,5 @@ Provides classes and interfaces for generating random strings based on RegSeed.
 
 ---
 
-[Previous]()  
-[Next]()
+[Previous](https://github.com/JanZsch/RegSeed/wiki/Error-Codes-And-Their-Meaning)  
+[Next](https://github.com/JanZsch/RegSeed/wiki/RegSeed-API)

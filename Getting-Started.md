@@ -40,5 +40,5 @@ For a more detailed description of *RegSeed*'s capabilities see [API]().
 
 ---
 
-[Previous](https://github.com/JanZsch/RegSeed/wiki/Home)
+[Previous](https://github.com/JanZsch/RegSeed/wiki/Home)  
 [Next](https://github.com/JanZsch/RegSeed/wiki/Supported-Regular-Expressions-and-Limitations)
