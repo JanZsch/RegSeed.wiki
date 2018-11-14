@@ -3,7 +3,7 @@ In the table below are listed all possible error values and their respective mea
 
 | RegexErrorType | Meaning |
 | -------------: | ------- |
-| IntegerIntervalSeparatorExpected | ',' expected" |
+| IntegerIntervalSeparatorExpected | ',' expected |
 | IntegerIntervalExpected |  Integer Interval expected, e.g. '{2,8}'. |
 | SingleCharacterExpected |  Single character expected, e.g. 'F'. |
 | CharacterRangeExpected |  Character range expected, e.g. 'f-z'. |
