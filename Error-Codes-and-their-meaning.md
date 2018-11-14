@@ -20,5 +20,5 @@ In the table below are listed all possible error values and their respective mea
 
 ---
 
-[Previous](https://github.com/JanZsch/RegSeed/wiki/Custom-Alphabets-and-RandomGenerators)
+[Previous](https://github.com/JanZsch/RegSeed/wiki/Custom-Alphabets-and-RandomGenerators)  
 [Next](https://github.com/JanZsch/RegSeed/wiki/API)
