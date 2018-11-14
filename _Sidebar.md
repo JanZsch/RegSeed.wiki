@@ -5,4 +5,4 @@
  
  ---
 
- ### [API](https://github.com/JanZsch/RegSeed/wiki/RegSeed-API)  
+ ### [API](https://github.com/JanZsch/RegSeed/wiki/API)  
