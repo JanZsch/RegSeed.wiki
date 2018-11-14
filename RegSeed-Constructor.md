@@ -1,5 +1,5 @@
 
-Create a new instances of the *Regseed*-class.
+Create new instances of the *Regseed*-class.
 
 ## Overloads
 
@@ -38,7 +38,7 @@ Create a new instances of the *Regseed*-class.
  **Remark:** When the provided regex pattern is invalid, this constructor throws an *ArgumentException*. If you cannot guarantee that the regex pattern is well-formed
   you might consider to load the regex pattern via the [*TryLoadPattern*] method
 
-## `RegSeed(IRandomGenerator, IParserAlphabet)` 
+## RegSeed(IRandomGenerator, IParserAlphabet)
 
   ```csharp
   
