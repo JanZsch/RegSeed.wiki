@@ -41,4 +41,4 @@ Thrown when called on instance with regex pattern already loaded.
   ---
   
   [Previous](https://github.com/JanZsch/RegSeed/wiki/RegSeed.SetMaxCharClassInverseLength-Method)  
-  [Next](https://github.com/JanZsch/RegSeed/wiki/RegSeed/RegSeed.TryLoadPattern-Method)
+  [Next](https://github.com/JanZsch/RegSeed/wiki/RegSeed.TryLoadPattern-Method)
